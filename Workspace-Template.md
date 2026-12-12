@@ -81,3 +81,17 @@ For automation specify the execution location, time zone, quiet periods, event i
 - Questions awaiting user input —
 - How to run, inspect, pause, resume and undo —
 - Review date and person responsible —
+
+## Private recovery checkpoint
+
+- Owner, scope, revision and timestamp with time zone —
+- Approved transferable decisions and source references —
+- Personal or restricted material excluded —
+- Local changes and private records missing from version control —
+- Last verified effect, outstanding attempt and duplicate check per workflow —
+- Dependencies to reconnect, required permissions and fallback —
+- Backup and restore evidence, date and reviewer —
+- Fresh-session rehearsal result and unresolved differences —
+- Cutover approval, trigger owner, stop condition and rollback owner —
+
+Keep this completed section private. Record verification outcomes without credentials.

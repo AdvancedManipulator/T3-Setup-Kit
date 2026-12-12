@@ -1,6 +1,8 @@
 # Build your own T3 workspace
 
-**Version 1.1 · Start here · This file works on its own**
+**Version 1.3 · Start here · This file works on its own**
+
+For the interview, install [T3 Code](https://t3.codes/docs/install) and sign in to one supported provider. If you received the full kit, see Dependencies.md for downloads and Structure.md for a worked example. Both are optional.
 
 Choose a new or existing project in T3. For a first trial, use an empty folder and a fictional example. Put this file in the project or attach it to a conversation. Start in Plan mode if available and paste the following request.
 
@@ -74,6 +76,8 @@ Produce a plan tailored to this user, even if the only implementation is a reusa
 6. **Validation and rollback.** Give each phase a pass condition, failure behavior and way back. Name the owner of the live trigger, if any.
 7. **Decision.** Ask which phase to approve or revise. Separate access, implementation and recurring live actions. Stop before modifying anything without applicable approval.
 
+Include a compact diagram or folder tree showing who receives requests, which sources each role can access and where private results live. Walk one example from request to output. List only relevant dependencies with official download or setup links, purpose, verification status and a fallback. Mark optional items clearly. If a source cannot be verified, say so instead of inventing a link.
+
 If planning mode prevents edits, give the user this handoff for an execution-capable session.
 
 > Read the approved plan and applicable project instructions. Implement only the approved phase. Preserve existing work, test with safe examples, verify the results and report what remains disabled. Ask before expanding scope.
@@ -114,6 +118,10 @@ Run applicable checks below using fictional inputs or an approved read-only samp
 Agree on a comparison period proportional to the risk. If replacing a routine, keep the replacement in preview during comparison. Verify the prior writer is paused before enabling the replacement. Preserve a rollback path. Verify the first real result at its destination. A scheduled start is not proof of delivery.
 
 ### 6. Leave a usable handoff
+
+Make recovery part of every setup. For a simple workflow, give the user a short reusable summary. For persistent work, identify which knowledge belongs to the project, user, provider and device. Record only approved decisions, sources, unfinished work, last verified outcomes and unknown effects in a private checkpoint. Never copy credentials or raw account history. If the full kit is present, use Portability.md for a clean-session rehearsal.
+
+Before a move, confirm ownership and access boundaries. Verify a private restore and test that a fresh session can reconstruct the next action without relying on old chat history. Recheck provider identity, limits, permissions and destination bindings. Require separate approval before changing accounts or live schedules. Keep one active writer, reconcile unknown outcomes and preserve a rollback path. Mark recovery unverified if no rehearsal was performed.
 
 Report what works now, what was tested, what is still a preview, what was skipped and why. Give the user the exact procedure to run, inspect, pause, resume and undo their setup. For manual work, explain how to repeat or revise the request. Include only relevant links and one numbered list of decisions. End substantive updates with actions for the user and the coordinator or specialists.
 

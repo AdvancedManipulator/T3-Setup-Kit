@@ -2,6 +2,12 @@
 
 This private pilot helps you design a T3 workspace around one real task. It works for individual and team projects. No scripts run when you open it.
 
+**New to T3?** See [what to install and where to get it](Dependencies.md). For the guided interview, start with T3 Code and one signed-in provider.
+
+**What will I end up with?** See [an example workspace](Structure.md) for the Manager, optional specialists, folder layout and a request followed through to a finished brief.
+
+**Changing accounts, switching computers or recovering lost context?** Follow the [portability and recovery guide](Portability.md). It includes a fictional rehearsal, cutover checks and a restart prompt.
+
 1. Copy [the standalone plan](T3-Implementation-Plan.md) into a separate project you control. Keep your answers and working records outside this shared repository.
 2. Open that project in T3. Choose Plan mode if available and paste the prompt below.
 3. Review the proposed workflow and a sample result before approving any changes.
