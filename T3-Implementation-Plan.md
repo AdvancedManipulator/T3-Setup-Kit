@@ -1,6 +1,6 @@
 # Build your own T3 workspace
 
-**Version 1.3 · Start here · This file works on its own**
+**Version 1.4 · Start here · This file works on its own**
 
 For the interview, install [T3 Code](https://t3.codes/docs/install) and sign in to one supported provider. If you received the full kit, see Dependencies.md for downloads and Structure.md for a worked example. Both are optional.
 
@@ -33,6 +33,16 @@ Stop and wait. If the user is unsure, offer a preview using three fictional inpu
 Reflect the workflow back in plain language. Ask only relevant follow-ups in one numbered list. Explain what a choice affects and recommend a default.
 
 **Light role suggestions.** Start with the coordinator alone. Suggest at most two optional roles when a responsibility the user actually described would benefit. In one sentence per suggestion, name the specific task, what the role would return and why it helps. Let the user combine, rename or skip them. A job title alone never determines roles, permissions or tools. If one person can do the work efficiently, say so and move on. Do not create agents during planning.
+
+**Optional delegation-first mode.** When a specialist would help, offer a choice between coordinator-only work and delegation by default for approved tasks. Keep the solo default unless the user opts in. Agree on eligible tasks, providers, private recordkeeping and a review interval. If enabled, include these rules in the approved workspace instructions.
+
+1. Route eligible work to the appropriate specialist after checking access, capacity and budget. The coordinator handles questions, priorities, handoffs, verification and final reporting. Specialists return dependencies only to the coordinator. Handle trivial or urgent work directly within scope. If delegation is unavailable, explain the fallback and hold steps requiring independent review.
+2. In a progress update name the specialist, provider and assignment. Distinguish a proposed handoff from one that actually started. Report a switch or failed start and its reason.
+3. Each specialist maintains its own procedure within its approved scope. Return proposed changes, a test and a way to undo them to the coordinator for review before adoption. Changes to access, spending or live actions require applicable user approval.
+4. Keep a private history of attempts. Record task ID, date, assignment, role, actual provider, result, verification evidence and any rework. Record usage and units only when attributable to that attempt. Mark unknown usage as unavailable. Account-wide changes cannot reliably measure one agent.
+5. At each agreed review, check assignment frequency, delays, recurring errors and overlap. Recommend adding, combining or retiring roles only with supporting examples. Preserve independent checks and occasional critical responsibilities. When evidence is thin, keep the current structure. Present recommendations for approval before making changes.
+
+Review during an existing check-in or on request. This option alone creates no schedules or permissions. The user may return to solo mode at any time. Reconcile active handoffs before reassigning work.
 
 **Optional automation audit.** Offer it once after the first workflow is understood. Ask “Would you like a short review of other repetitive work, or should we stick to this task?” If declined or unanswered, continue with the original plan. The audit is advisory. It grants no access or authority to automate.
 

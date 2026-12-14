@@ -26,6 +26,20 @@ Use these to see how the same planning process changes with the work. None requi
 
 **Setup** One coordinator and a read-only source. Store only aggregate counts in the brief. Ask about week boundaries and the delivery destination. On a missing list, report unknown coverage. On a second run for the same event, update the preview without duplicate outreach. If scheduling is unavailable, use a weekly manual request.
 
+### Delegation-first example
+
+The user opts in for read-only staffing checks. The following handoff and history are fictional.
+
+**Progress update** “Roster Check is using Provider A to verify Saturday's counts. I'll compare the result with the latest sign-up list before preparing your brief.”
+
+| ID / attempt | Date | Assignment | Specialist / provider | Outcome and evidence | Measured usage |
+| --- | --- | --- | --- | --- | --- |
+| V-12 / 1 | May 8 | Check Saturday coverage | Roster Check / Provider A | Verified two openings against roster revision 4 | Unavailable |
+
+**Procedure improvement** Roster Check proposes separate confirmed and tentative columns. The coordinator tests that one tentative person leaves two openings in this example. If the change miscounts volunteers, restore the previous template.
+
+**Monthly review** Four briefs used the same check. No repeated delays or errors surfaced. Keep one specialist and revisit next month. No new roles or automatic messages are needed.
+
 ## Project team · Release review
 
 **Request** “Prepare a release recommendation when a candidate is ready. Require another person to approve any release.”

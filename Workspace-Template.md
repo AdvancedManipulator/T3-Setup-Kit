@@ -33,6 +33,20 @@ When sources conflict, follow [rule] or ask [owner]. Keep private working record
 - Return — [result, evidence, gaps, questions, suggested next step]
 - Provider and usage limits, if applicable —
 
+### Optional delegation-first record
+
+- Mode — coordinator only by default / delegation-first if approved
+- Eligible assignments, direct-work exceptions and review boundaries —
+- Update — “[Specialist] is using [provider] to [task]. I will verify [acceptance check].”
+- Private log location and retention —
+
+| ID / attempt | Date | Assignment | Specialist / provider | Outcome and evidence | Measured usage or unavailable |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+- Procedure improvement — [owner, proposed change, test, rollback, coordinator review]
+- Role review — [interval, evidence of delays or overlap, keep / add / combine / retire, decision and next review]
+
 ## Optional automation audit
 
 Skip unless requested. Record up to three candidates. Omit confidential examples.
