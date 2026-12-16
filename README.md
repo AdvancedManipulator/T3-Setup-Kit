@@ -4,6 +4,14 @@ This private pilot helps you design a T3 workspace around one real task. It work
 
 **New to T3?** See [what to install and where to get it](Dependencies.md). For the guided interview, start with T3 Code and one signed-in provider.
 
+## Portable workspace
+
+1. If you already have the portable ZIP, skip to step 2. Otherwise, on GitHub choose **Code → Download ZIP**. For a smaller archive without maintenance tools, run `python tools/package.py` with Python 3.9+ and Git from a local checkout. It creates `T3-Portable-Setup.zip` at the repository root.
+2. Extract the archive into a new private folder outside this repository. Follow [START-HERE.md](START-HERE.md) and open the extracted `Workspace/` folder as a new T3 project.
+3. Choose the roles you need. Use `Project-template/` if you want a dedicated project manager. Keep your profile and working records in your private copy.
+
+## Guided interview
+
 **What will I end up with?** See [an example workspace](Structure.md) for the Manager, optional specialists, folder layout and a request followed through to a finished brief.
 
 **Who does the work?** Start with one coordinator. If you prefer to delegate recurring work, see the [delegation-first staffing example](Examples.md). The coordinator announces assignments, checks results and recommends role changes from actual use.

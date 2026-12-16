@@ -1,0 +1,13 @@
+00-Manager/state/live/
+**/notes/
+**/attachments/
+**/private/
+.env
+.env.*
+*.log
+*.sqlite*
+*.db
+*.key
+*.pfx
+__pycache__/
+target/

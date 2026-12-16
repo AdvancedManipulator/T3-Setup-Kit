@@ -1,0 +1,25 @@
+# T3 Code · portable Manager workspace
+
+**Extract the ZIP or copy the template files into a new, empty location.** The working project is the `Workspace` subfolder. Keep your working copy outside the shared repository. No code runs on extraction. Sign in separately on the destination.
+
+## First session
+
+1. Unzip locally. Keep the original setup running independently. Pick a different private folder, project name and working records for the new use case.
+2. Read [Dependencies](Dependencies.md). Install or open T3 Code and sign into an approved provider on the destination. Start with one provider. No API key or paid fallback is required by these templates.
+3. Register **Workspace** as a new T3 project. Start one chat named **00-Manager**. Select Plan mode for discovery if available.
+4. Paste the following. Review the proposed settings before authorizing work.
+
+> Read AGENTS.md, 00-Manager/AGENTS.md, 00-Manager/profile.md and 00-Manager/roster.md. Act as my primary Manager. This is a new use case. Ask one numbered set of questions about my goal, first deliverable, people, sources of truth, boundaries, providers, time zone and work hours. Propose a minimal roster, an approval matrix and a sample output using fictional data. Wait for my decisions before writing anything. Keep all external actions and automation off.
+
+5. After review, fill the profile. Copy blank tables from `00-Manager/templates/` into private `00-Manager/state/live/` without overwriting records. Enable only needed roles. The Manager should create private routing references only after each destination is confirmed.
+6. Run the [acceptance checks](Workspace/00-Manager/routines/acceptance.md). Start with manual operation. A role file alone does not launch an agent, and a schedule description does not create a Windows task.
+
+## Reference
+
+- [Architecture and role catalog](Workspace/00-Manager/roster.md)
+- [Project manager setup](Project-template/AGENTS.md)
+- [Optional automation and integrations](Workspace/00-Manager/routines/operations.md)
+- [Original guided setup](README.md) and [migration and recovery](Portability.md)
+- [Full setup interview](T3-Implementation-Plan.md)
+
+Replace the example defaults deliberately. Do not merge source and destination inboxes, schedules or accounts.
