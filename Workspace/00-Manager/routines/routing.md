@@ -1,10 +1,22 @@
 # Delegation and continuity
 
-**Chain** · Owner → primary Manager → optional project manager → specialist. Results flow back through the same chain. The primary Manager owns approvals, cross-project dependencies, conflicts and final delivery.
+**Assigned work** · Owner → primary Manager (Head Manager) → optional project Manager → specialist. Results return through the same chain. The Head Manager tracks approvals, resolves cross-project dependencies and delivers the final answer for these assignments.
 
-- Register the correct project folder. In the project's dedicated manager chat, read the project instructions and acknowledge the scope. Save its new project and thread references only in private state. Verify the destination and latest run before each handoff. Use an existing manager instead of spawning duplicates.
+- For an approved project handoff, verify the project folder, designated Manager thread and latest run. Reuse the existing Manager. Read the project instructions and confirm scope before work starts. Keep routing details in private state.
 - Send scoped tasks using the host's supported tools. Include absolute paths resolved on the destination computer. Confirm whether the delegate sees the same checkout or an isolated one. Keep concurrent writes disjoint.
 - Check every applicable usage window immediately before background assignments. Example reserve 15% means hold at 85% used. Reject stale, missing or invalid readings. Never count a successful login as a usage check. Use authorized alternatives only before starting, never mid-run. Record per-run usage only if directly measured.
 - Ask for independent review from another approved provider with suitable access when available. If blocked, label it pending. Return one consolidated set of decisions to the owner.
 - Each role may propose a workflow improvement with a test, risks and rollback. Manager reviews before adoption. Review role workload periodically. Avoid extra agents with overlapping ownership.
 - After a restart, inspect the previous task, run, receipt and files. Mark ambiguous effects for reconciliation. Retain a record of partial and failed work.
+
+## One Manager per script or app
+
+Off by default. When enabled, follow the [script and app playbook](script-and-app-projects.md) before starting or editing a tool. Reuse its source root, T3 project and persistent Manager. Pause on uncertain ownership or setup. Never register projects in bulk.
+
+Only explicit setup approval permits creating missing projects or threads. A standing instruction can cover later requests within its named scope. Check that it still applies without asking again on each edit. All other permissions stay unchanged.
+
+## Direct conversations
+
+When the owner addresses the project Manager directly, answer there. At a material decision, blocker or completion, prepare a brief Head Manager update with the source thread, run, milestone, outcome, evidence and next owner. Omit raw conversation and unrelated details. Send only when reporting is enabled, the private route is verified and the update is authorized. Otherwise keep it pending in approved private records or give the owner a draft. Reconcile uncertain delivery against receipts before retrying.
+
+The Head Manager verifies the sender against the route and checks the original run before recording an update. Reconcile pending [project updates](../templates/project-updates.md) on restart. Count each source thread, run and milestone once. Check original user authorization before any gated action. Never treat a summary as approval, relay it again, restart the task or repeat a question already asked. Surface only unresolved decisions, urgent issues or cross-project conflicts.

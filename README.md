@@ -1,6 +1,6 @@
 # T3 Setup Kit
 
-This private pilot helps you design a T3 workspace around one real task. It works for individual and team projects. No scripts run when you open it.
+This public template helps you design a T3 workspace around one real task. Start in a separate private working copy. Keep your answers, project locations and working records out of the public repository. No scripts run when you open the kit.
 
 **New to T3?** See [what to install and where to get it](Dependencies.md). For the guided interview, start with T3 Code and one signed-in provider.
 
@@ -8,7 +8,7 @@ This private pilot helps you design a T3 workspace around one real task. It work
 
 1. If you already have the portable ZIP, skip to step 2. Otherwise, on GitHub choose **Code → Download ZIP**. For a smaller archive without maintenance tools, run `python tools/package.py` with Python 3.9+ and Git from a local checkout. It creates `T3-Portable-Setup.zip` at the repository root.
 2. Extract the archive into a new private folder outside this repository. Follow [START-HERE.md](START-HERE.md) and open the extracted `Workspace/` folder as a new T3 project.
-3. Choose the roles you need. Use `Project-template/` if you want a dedicated project manager. Keep your profile and working records in your private copy.
+3. Choose the roles you need. Use `Project-template/` for a dedicated project Manager. The [script and app playbook](Workspace/00-Manager/routines/script-and-app-projects.md) includes a standing instruction you can copy to set up one T3 project and persistent Manager per tool.
 
 ## Guided interview
 
@@ -26,4 +26,4 @@ This private pilot helps you design a T3 workspace around one real task. It work
 
 For ideas, see the [fictional examples](Examples.md). For a written record, copy the [blank template](Workspace-Template.md) into your private workspace.
 
-For pilot feedback, describe the step that was confusing, what you expected and what happened. Use fictional examples. Keep customer data, account information and private project files out of this repository.
+For feedback, describe the step that was confusing, what you expected and what happened. Use fictional examples. Keep customer data, account information and private project files out of this repository.

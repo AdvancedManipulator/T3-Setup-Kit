@@ -2,6 +2,7 @@ Dependencies.md
 Examples.md
 Portability.md
 Project-template/AGENTS.md
+Project-template/Project-Brief.md
 README.md
 START-HERE.md
 Structure.md
@@ -32,6 +33,7 @@ Workspace/00-Manager/roster.md
 Workspace/00-Manager/routines/acceptance.md
 Workspace/00-Manager/routines/operations.md
 Workspace/00-Manager/routines/routing.md
+Workspace/00-Manager/routines/script-and-app-projects.md
 Workspace/00-Manager/templates/active-tasks.md
 Workspace/00-Manager/templates/assignment.md
 Workspace/00-Manager/templates/blocked-tasks.md
@@ -41,4 +43,6 @@ Workspace/00-Manager/templates/delegated-tasks.md
 Workspace/00-Manager/templates/last-run.md
 Workspace/00-Manager/templates/morning-queue.md
 Workspace/00-Manager/templates/open-questions.md
+Workspace/00-Manager/templates/project-routes.md
+Workspace/00-Manager/templates/project-updates.md
 Workspace/AGENTS.md

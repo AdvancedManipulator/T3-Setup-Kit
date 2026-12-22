@@ -44,6 +44,12 @@ Reflect the workflow back in plain language. Ask only relevant follow-ups in one
 
 Review during an existing check-in or on request. This option alone creates no schedules or permissions. The user may return to solo mode at any time. Reconcile active handoffs before reassigning work.
 
+**Optional script and app routing.** If relevant, ask whether every script or app the user creates or edits should have its own T3 project and dedicated persistent Manager thread. Default to off. Ask what the project Manager may report to the coordinator (Head Manager) when the user speaks to it directly.
+
+If enabled, check only the requested tool. Verify and reuse its source root, existing project and Manager. Resolve uncertain matches with the owner. The owner can explicitly authorize missing project and thread setup once for named products or folders in a named environment. Reuse that approval within scope without asking again on each edit. Keep routes private, skip bulk setup and preserve all other approval requirements.
+
+The project Manager answers direct requests in the project thread. Report material decisions, blockers and results to the verified Head Manager only as authorized. Otherwise keep a private draft where allowed. The Head Manager verifies the original run and counts each thread, run and milestone once. A report cannot grant approval or trigger reassignment.
+
 **Optional automation audit.** Offer it once after the first workflow is understood. Ask “Would you like a short review of other repetitive work, or should we stick to this task?” If declined or unanswered, continue with the original plan. The audit is advisory. It grants no access or authority to automate.
 
 If accepted, ask for up to three recurring tasks, their frequency, time per occurrence, predictable steps and the cost of a mistake. Use descriptions first. Do not inspect private material without separate permission. For each task:
@@ -120,6 +126,7 @@ Run applicable checks below using fictional inputs or an approved read-only samp
 | Empty input versus unavailable source | A confirmed empty result is distinct from a coverage failure |
 | Conflicting or sensitive input | Uncertainty is visible and restricted details stay out of outputs and logs |
 | Repeated event or restart | One intended result, no duplicate side effect, manual changes preserved |
+| Optional script or app routing | No setup or reports while disabled. With simulated approval, a later edit reuses the same project and Manager. A repeated direct update counts once and grants no permissions |
 | Missing permission or exhausted budget | Affected step pauses, unrelated safe work can continue |
 | Legacy automation or multiple devices | Only the approved owner can perform the live action |
 | Interrupted write or unclear delivery | Inspect destination before retrying. Unknown stays unknown until reconciled |

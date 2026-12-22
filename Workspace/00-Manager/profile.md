@@ -15,6 +15,9 @@ Complete with the owner before activation. Store confidential paths and identifi
 | External recipients, purchasing and publishing | Draft only |
 | Notifications, reminders, overnight work and exceptions | Off |
 | Project managers, shared inbox and peers | None |
+| Dedicated T3 project and persistent Manager for each script or app created or edited | Off, no setup authorized |
+| Standing setup approval, scope alias and decision reference | None |
+| Direct conversation reports to the Head Manager | Off, no route or reporting scope approved |
 | Accounts, connectors and prerequisites to verify | Unset |
 | Retention, backup owner and restore test | Unset |
 | Approval record and last validation | Unset |

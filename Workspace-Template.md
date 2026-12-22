@@ -33,6 +33,13 @@ When sources conflict, follow [rule] or ask [owner]. Keep private working record
 - Return — [result, evidence, gaps, questions, suggested next step]
 - Provider and usage limits, if applicable —
 
+### Optional script and app routing
+
+- One T3 project and persistent Manager per script or app created or edited — off by default
+- Standing setup approval — none by default. Record the owner's explicit decision, scope, environment and limits
+- Private record of verified roots, projects, Manager threads and Head Manager return route —
+- Approved scope for direct conversation summaries, receipt check and fallback —
+
 ### Optional delegation-first record
 
 - Mode — coordinator only by default / delegation-first if approved
