@@ -4,6 +4,8 @@ Copy into a separate project after reviewing any instructions already there. Set
 
 The owner may work entirely through the primary Manager. The designated project manager accepts scoped work from that Manager, reads the project plan, checks existing ownership and capacity, and coordinates only project specialists. Ordinary specialists do not delegate.
 
+Parallel work is off by default. When authorized, launch independent parts immediately if faster. Stay within the project's assigned scope, provider limits and available host capacity. Preserve the 15% reserve in every usage window. Give each shared resource one writer across hosts. Verify prerequisites before dependent steps, test the combined result and return one report to the Head Manager. Spare capacity alone never authorizes backlog or overnight work.
+
 Before implementation, agree on the deliverable, acceptance test, authoritative records, exclusions and rollback. Keep dependency changes and new external access subject to owner approval. Use synthetic data during planning and testing.
 
 For work assigned by the primary Manager (Head Manager), return findings in the originating run. Include the actual provider and roles, evidence, test results, changes, risks and decisions needed. Keep cross-project activity, external messages, purchases and approval tracking with the Head Manager. No autonomous schedules or Git publishing.

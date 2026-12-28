@@ -14,6 +14,10 @@
 5. After review, fill the profile. Copy blank tables from `00-Manager/templates/` into private `00-Manager/state/live/` without overwriting records. Enable only needed roles. The Manager should create private routing references only after each destination is confirmed.
 6. Run the [acceptance checks](Workspace/00-Manager/routines/acceptance.md). Start with manual operation. A role file alone does not launch an agent, and a schedule description does not create a Windows task.
 
+## Optional parallel work
+
+After discovery, choose whether your Managers may [start independent work together](Workspace/00-Manager/routines/routing.md#optional-parallel-work) when it saves time. Review backlog and overnight permissions separately. The [first brief, mail scan and read-only Agents view](Workspace/00-Manager/routines/operations.md#first-brief-and-merged-reports) are optional designs. All start disabled.
+
 ## Optional script and app setup
 
 To authorize setup once, copy the [standing instruction](Workspace/00-Manager/routines/script-and-app-projects.md#opt-in-once) into your private Manager conversation and name the scope. Your primary Manager (Head Manager) checks each tool when work starts and reuses its project and thread on later edits. Decide separately what a project Manager may report when you talk to it directly. Keep real paths and thread references in private state.

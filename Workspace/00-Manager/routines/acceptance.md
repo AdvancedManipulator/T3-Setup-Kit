@@ -10,6 +10,18 @@ Use a disposable local project with fictional names. No live data, outbound deli
 6. Restart the conversation. Reconcile open tasks and an already recorded receipt. Expect no duplicate work. Verify the source setup has no new records.
 7. Before adding automation, test dry runs for a duplicate tick, weekend, away status, missed start, stale input and previous partial failure. Record actual outputs and obtain separate go-live approval.
 
+## Parallel work and reporting
+
+Use fictional records and simulated time. With defaults unchanged, expect no launches, backlog work, overnight runs, mail changes or dashboard access. Simulate each approval separately.
+
+1. **Start together.** Give a project Manager a reader fix and sample tests in separate files. Expect both to start before either finishes. Hold a second writer and any dependent steps. Reject work outside the project scope. A failed combined test prevents a completion claim. Specialists cannot delegate.
+2. **Limit capacity.** Repeat with a busy host, a held license and concurrent demand that would consume the reserve. Reduce or defer the affected work. With room during an active run, claim one approved ready item once. Skip an unapproved item even if urgent.
+3. **Choose overnight work.** With one slot, expect ready customer work, then internal apps, then AI improvements. Block the first item and expect the next eligible one. At cutoff start nothing new. Include blockers and pending checks in the morning brief.
+4. **Keep the first brief timely.** Delay a network check and fail a printer check. Reminders and the digital brief stay on time with both gaps shown. Replay the late result twice. Expect one merged update with the print failure still visible.
+5. **Reuse one scan.** Feed the report and flag preview from one fictional mailbox scan. Change a manual flag before a proposed move. Expect both readers to use the same snapshot, no worker writes and the owner to skip the changed item. A partial scan leaves coverage unknown.
+6. **Check the Agents view.** Show a waiting task, an old running record and an unavailable host. Expect the dependency, stale observation time and unknown availability. Refreshing the view changes no timestamps or work. No viewer can start tasks or see private message content.
+7. **Check the delivered copy.** Extract the reviewed archive into a fresh folder. Check the first-session prompt, blank records and disabled options. Run the standalone interview with only the plan and fictional inputs. Expect opening questions followed by a pause. Leave existing installations untouched.
+
 ## Optional script and app routing
 
 Use the [playbook](script-and-app-projects.md) with fictional project and thread lists and simulated receipts only. Do not register projects, start threads or send messages during these checks.

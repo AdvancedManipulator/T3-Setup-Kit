@@ -54,6 +54,17 @@ When sources conflict, follow [rule] or ask [owner]. Keep private working record
 - Procedure improvement — [owner, proposed change, test, rollback, coordinator review]
 - Role review — [interval, evidence of delays or overlap, keep / add / combine / retire, decision and next review]
 
+### Optional parallel work
+
+All options are disabled until approved individually.
+
+- Parallel assignments — [eligible Managers, roles, ready steps, dependencies, resource owners and limits]
+- Spare capacity — [approved backlog, per-window reserve, host checks and stop conditions]
+- Overnight work — [eligible tasks, priority order, cutoff, time zone and morning handoff]
+- First brief — [deadline, source limits, coverage gaps and report owner]
+- Shared mail scan — [mailbox owner, permitted fields, review period and separate action approvals]
+- Read-only Agents view — [approved viewers, fields, sources and maximum age]
+
 ## Optional automation audit
 
 Skip unless requested. Record up to three candidates. Omit confidential examples.

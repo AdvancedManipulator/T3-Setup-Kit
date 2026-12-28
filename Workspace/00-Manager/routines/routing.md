@@ -9,6 +9,21 @@
 - Each role may propose a workflow improvement with a test, risks and rollback. Manager reviews before adoption. Review role workload periodically. Avoid extra agents with overlapping ownership.
 - After a restart, inspect the previous task, run, receipt and files. Mark ambiguous effects for reconciliation. Retain a record of partial and failed work.
 
+## Optional parallel work
+
+Once the owner opts in, start independent, approved work together by default whenever it saves time. Keep small tasks together when handoffs would take longer. The Head Manager coordinates across projects. An authorized project Manager can divide its own assignment among approved specialists within the same limits. Specialists return results to their assigning Manager and cannot delegate.
+
+1. **Start ready work immediately.** Give each part a task ID, owner, inputs, allowed changes and acceptance check. Launch ready parts before waiting on others. Continue planning while they run. For example, one specialist can prepare sample tests while another edits the reader. Run the tests on the integrated revision before accepting it.
+2. **Size the group for this run.** Start with the smaller of the approved limit and the number of ready tasks. Reduce it for work already running across Managers, host load, memory, licenses and resource locks. Check projected provider usage for running and proposed work together. Keep 15% of every window for direct requests. Recheck before each start and defer if capacity is uncertain.
+3. **Protect shared work.** Readers can share a verified revision. Give each live file, record, device or other exclusive resource one writer across all hosts. Hold conflicting steps until the owner releases the lock and the next writer verifies the revision. Preserve stricter project and safety rules.
+4. **Verify and combine.** Record actual starts and waits in the private [attempt log](../templates/delegated-tasks.md). Release dependent steps only after checking the required output. Reconcile conflicting findings, verify the combined result and return one report with evidence, failures, gaps and decisions. Keep unverified outcomes pending.
+
+## Optional backlog and overnight work
+
+If separately enabled, use spare capacity during an active run for [ready tasks](../templates/active-tasks.md) expressly approved for background work. Confirm current scope, dependencies, access, locks and capacity. Claim each item once. Keep foreground work first and leave capacity idle if nothing qualifies. Never start a scheduler or expand permissions to fill a gap.
+
+Overnight work also requires an approved window and unattended scope. Choose ready customer projects first, internal applications second and AI improvements third. Skip blocked items and record the reason. Stop new starts at the cutoff. Hand off verified results, pending effects, failures and decisions in the next brief.
+
 ## One Manager per script or app
 
 Off by default. When enabled, follow the [script and app playbook](script-and-app-projects.md) before starting or editing a tool. Reuse its source root, T3 project and persistent Manager. Pause on uncertain ownership or setup. Never register projects in bulk.

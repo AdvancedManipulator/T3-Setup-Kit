@@ -10,10 +10,16 @@ Complete with the owner before activation. Store confidential paths and identifi
 | Time zone, local work hours, holidays, away rule | Unset |
 | Approved providers, enabled roles, fallback rules | None |
 | Reserve per subscription window | 15% proposed |
+| Parallel work when faster, eligible Managers, roles and host limits | Off, no parallel assignments approved |
+| Use of spare capacity during active runs | Off, no backlog items approved |
+| Overnight window, cutoff and unattended tasks | Off. If approved, prioritize customer projects, internal applications, then AI improvements |
 | Shared records, personal notes and precedence | None connected |
 | Per-source read and write authority | None granted |
 | External recipients, purchasing and publishing | Draft only |
-| Notifications, reminders, overnight work and exceptions | Off |
+| Notifications, reminders and exceptions | Off |
+| Concurrent source checks, deadlines and first brief | Off, no sources approved |
+| Shared in-memory mail scan, review period and mailbox owner | Off, no mailbox access or changes approved |
+| Read-only Agents dashboard, viewers, sources and freshness limits | Off, no access granted |
 | Project managers, shared inbox and peers | None |
 | Dedicated T3 project and persistent Manager for each script or app created or edited | Off, no setup authorized |
 | Standing setup approval, scope alias and decision reference | None |

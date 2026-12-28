@@ -44,6 +44,10 @@ Reflect the workflow back in plain language. Ask only relevant follow-ups in one
 
 Review during an existing check-in or on request. This option alone creates no schedules or permissions. The user may return to solo mode at any time. Reconcile active handoffs before reassigning work.
 
+**Optional parallel work.** If independent steps would finish faster together, ask whether the coordinator and designated project Managers may start them immediately within their approved scopes. Keep this off by default. Size each group for the work, current host load, locks and verified provider capacity. Reserve 15% of each usage window for direct requests. Keep one writer per resource. Verify dependencies and combine checked results into one report.
+
+Ask separately about using spare capacity for expressly approved ready tasks during a run and about unattended hours. A suggested overnight order is customer projects, internal apps, then AI improvements. If relevant, offer a prompt first brief with missing sources marked, one screened mail scan in memory or a read-only view of agent status with observation times. Leave unselected options off. None of these choices authorizes live changes.
+
 **Optional script and app routing.** If relevant, ask whether every script or app the user creates or edits should have its own T3 project and dedicated persistent Manager thread. Default to off. Ask what the project Manager may report to the coordinator (Head Manager) when the user speaks to it directly.
 
 If enabled, check only the requested tool. Verify and reuse its source root, existing project and Manager. Resolve uncertain matches with the owner. The owner can explicitly authorize missing project and thread setup once for named products or folders in a named environment. Reuse that approval within scope without asking again on each edit. Keep routes private, skip bulk setup and preserve all other approval requirements.
@@ -126,6 +130,7 @@ Run applicable checks below using fictional inputs or an approved read-only samp
 | Empty input versus unavailable source | A confirmed empty result is distinct from a coverage failure |
 | Conflicting or sensitive input | Uncertainty is visible and restricted details stay out of outputs and logs |
 | Repeated event or restart | One intended result, no duplicate side effect, manual changes preserved |
+| Optional parallel work | Simulate two independent reads, a locked edit and a late result. Only ready work starts. The first brief shows the gap. One owner verifies and merges the results |
 | Optional script or app routing | No setup or reports while disabled. With simulated approval, a later edit reuses the same project and Manager. A repeated direct update counts once and grants no permissions |
 | Missing permission or exhausted budget | Affected step pauses, unrelated safe work can continue |
 | Legacy automation or multiple devices | Only the approved owner can perform the live action |

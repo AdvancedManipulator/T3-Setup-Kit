@@ -10,6 +10,8 @@ This public template helps you design a T3 workspace around one real task. Start
 2. Extract the archive into a new private folder outside this repository. Follow [START-HERE.md](START-HERE.md) and open the extracted `Workspace/` folder as a new T3 project.
 3. Choose the roles you need. Use `Project-template/` for a dedicated project Manager. The [script and app playbook](Workspace/00-Manager/routines/script-and-app-projects.md) includes a standing instruction you can copy to set up one T3 project and persistent Manager per tool.
 
+For [parallel work](START-HERE.md#optional-parallel-work), the kit includes guidance, blank records and fictional tests. No dispatcher or dashboard is installed. To update an existing workspace, extract into a fresh private folder, compare the guides and new record columns, then adopt only the changes you approve. Preserve local records and permissions.
+
 ## Guided interview
 
 **What will I end up with?** See [an example workspace](Structure.md) for the Manager, optional specialists, folder layout and a request followed through to a finished brief.
